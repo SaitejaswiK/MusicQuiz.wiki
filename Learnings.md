@@ -1,9 +1,9 @@
-Basics of Angualr 2
+* Basics of Angualr 2
 
-Use of Components
+* Use of Components
 
-About Json files
+* About Json files
 
-How to link Json files with HTML 
+* How to link Json files with HTML 
 
-Basics of Typescript
+* Basics of Typescript
